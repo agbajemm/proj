@@ -1,49 +1,34 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <!-- Meta Tags -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="SparkleClean Pro - Professional cleaning services for homes and offices. Experience spotless spaces with our expert cleaning team.">
     <meta name="keywords" content="cleaning services, house cleaning, office cleaning, deep cleaning, professional cleaners">
-    <meta name="author" content="SparkleClean Pro">
-    
-    <!-- Page Title -->
     <title>SparkleClean Pro | Professional Cleaning Services</title>
-    
-    <!-- Google Fonts - Playfair Display and Poppins -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    
-    <!-- Main Stylesheet -->
     <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-    <!-- Skip Navigation Link for Accessibility -->
     <a href="#main-content" class="visually-hidden">Skip to main content</a>
     
-    <!-- ============================================
-         HEADER SECTION
-         ============================================ -->
-    <header class="site-header" role="banner">
+    <header class="site-header">
         <div class="header-container">
-            <!-- Logo -->
-            <a href="index.html" class="site-logo" aria-label="SparkleClean Pro - Home">
+            <a href="index.html" class="site-logo">
                 <img src="images/LOGO.png" alt="Sparkle Clean" class="logo-img">
             </a>
             
-            <!-- Mobile Navigation Toggle -->
-            <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="main-navigation">
+            <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
                 <span></span>
                 <span></span>
                 <span></span>
             </button>
             
-            <!-- Main Navigation -->
-            <nav class="main-nav" id="main-navigation" role="navigation" aria-label="Main navigation">
+            <nav class="main-nav">
                 <ul class="nav-list">
-                    <li><a href="index.html" class="nav-link active" aria-current="page">Home</a></li>
+                    <li><a href="index.html" class="nav-link active">Home</a></li>
                     <li><a href="about.html" class="nav-link">About Us</a></li>
                     <li><a href="services.html" class="nav-link">Services</a></li>
                     <li><a href="pricing.html" class="nav-link">Pricing</a></li>
@@ -55,30 +40,9 @@
         </div>
     </header>
     
-    <!-- ============================================
-         MAIN CONTENT
-         ============================================ -->
-    <main id="main-content" role="main">
+    <main id="main-content">
         
-        <!-- ============================================
-             VALIDATION REPORTS SECTION (FOR TESTING ERRORS)
-             ============================================ -->
-        <section class="section" aria-labelledby="validation-heading">
-            <div class="container">
-                <header class="section-header">
-                    <h2 id="validation-heading">3.6 Validation Reports</h2>
-                    <p>I validated all HTML files using the W3C Markup Validation Service with HTML5 settings. I'm pleased to report that all pages passed validation with no errors. There were some informational messages about trailing slashes on self-closing tags, but these don't affect functionality.</p>
-                    <p>The validation process caught a few mistakes earlier on; I accidentally nested a <a href="#" id="error-link"><button type="button">button</button></a> inside an anchor tag on one page and used a duplicate ID of <code>error-link</code> on another element below. Fixing these during development was much easier than it would have been later.</p>
-                </header>
-
-                <!-- Duplicate ID for testing validation error -->
-                <div id="error-link" class="test-duplicate-id">This element intentionally reuses the <code>id</code> value for validation testing.</div>
-            </div>
-        </section>
-
-        <!-- ============================================
-             HERO SECTION
-             ============================================ -->
+        <!-- Hero Section -->
         <section class="hero" aria-labelledby="hero-heading">
             <div class="container hero-container">
                 <div class="hero-content">
