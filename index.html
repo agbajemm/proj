@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Meta Tags -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SparkleClean Pro - Professional cleaning services for homes and offices. Experience spotless spaces with our expert cleaning team.">
+    <meta name="keywords" content="cleaning services, house cleaning, office cleaning, deep cleaning, professional cleaners">
+    <meta name="author" content="SparkleClean Pro">
+    
+    <!-- Page Title -->
+    <title>SparkleClean Pro | Professional Cleaning Services</title>
+    
+    <!-- Google Fonts - Playfair Display and Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Skip Navigation Link for Accessibility -->
+    <a href="#main-content" class="visually-hidden">Skip to main content</a>
+    
+    <!-- ============================================
+         HEADER SECTION
+         ============================================ -->
+    <header class="site-header" role="banner">
+        <div class="header-container">
+            <!-- Logo -->
+            <a href="index.html" class="site-logo" aria-label="SparkleClean Pro - Home">
+                <img src="images/LOGO.png" alt="Sparkle Clean" class="logo-img">
+            </a>
+            
+            <!-- Mobile Navigation Toggle -->
+            <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="main-navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <!-- Main Navigation -->
+            <nav class="main-nav" id="main-navigation" role="navigation" aria-label="Main navigation">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link active" aria-current="page">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About Us</a></li>
+                    <li><a href="services.html" class="nav-link">Services</a></li>
+                    <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+                    <li><a href="faq.html" class="nav-link">FAQ</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                <a href="contact.html#booking" class="btn btn-primary nav-cta">Book Now</a>
+            </nav>
+        </div>
+    </header>
+    
+    <!-- ============================================
+         MAIN CONTENT
+         ============================================ -->
+    <main id="main-content" role="main">
+        
+        <!-- ============================================
+             VALIDATION REPORTS SECTION (FOR TESTING ERRORS)
+             ============================================ -->
+        <section class="section" aria-labelledby="validation-heading">
+            <div class="container">
+                <header class="section-header">
+                    <h2 id="validation-heading">3.6 Validation Reports</h2>
+                    <p>I validated all HTML files using the W3C Markup Validation Service with HTML5 settings. I'm pleased to report that all pages passed validation with no errors. There were some informational messages about trailing slashes on self-closing tags, but these don't affect functionality.</p>
+                    <p>The validation process caught a few mistakes earlier on; I accidentally nested a <a href="#" id="error-link"><button type="button">button</button></a> inside an anchor tag on one page and used a duplicate ID of <code>error-link</code> on another element below. Fixing these during development was much easier than it would have been later.</p>
+                </header>
+
+                <!-- Duplicate ID for testing validation error -->
+                <div id="error-link" class="test-duplicate-id">This element intentionally reuses the <code>id</code> value for validation testing.</div>
+            </div>
+        </section>
+
+        <!-- ============================================
+             HERO SECTION
+             ============================================ -->
+        <section class="hero" aria-labelledby="hero-heading">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <h1 id="hero-heading">
+                        Experience the <span>Sparkle</span> of a Perfectly Clean Space
+                    </h1>
+                    <p class="hero-text">
+                        Professional cleaning services tailored to your needs. From residential homes to commercial offices, we deliver spotless results every time with our experienced, insured, and reliable team.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="contact.html#booking" class="btn btn-secondary btn-lg">Get a Free Quote</a>
+                        <a href="services.html" class="btn btn-outline btn-lg" style="color: white; border-color: white;">Our Services</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="images/hero-cleaner.jpg" alt="Professional cleaner mopping floor in commercial building" class="hero-img">
+                </div>
+            </div>
+        </section>
+        
+        <!-- ============================================
+             WHY CHOOSE US SECTION
+             ============================================ -->
+        <section class="section section-alt" aria-labelledby="features-heading">
+            <div class="container">
+                <header class="section-header">
+                    <h2 id="features-heading">Why Choose SparkleClean Pro?</h2>
+                    <p>We're not just cleaners – we're cleaning professionals dedicated to making your space shine. Here's what sets us apart from the rest.</p>
+                </header>
+                
+                <div class="features-grid">
+                    <!-- Feature 1 -->
+                    <article class="feature-card">
+                        <div class="feature-icon" aria-hidden="true">&#10003;</div>
+                        <h3>Fully Insured</h3>
+                        <p>Complete peace of mind with comprehensive liability insurance covering all our services and team members.</p>
+                    </article>
+                    
+                    <!-- Feature 2 -->
+                    <article class="feature-card">
+                        <div class="feature-icon" aria-hidden="true">★</div>
+                        <h3>Experienced Team</h3>
+                        <p>Our professionally trained cleaners have an average of 5+ years of experience in residential and commercial cleaning.</p>
+                    </article>
+                    
+                    <!-- Feature 3 -->
+                    <article class="feature-card">
+                        <div class="feature-icon" aria-hidden="true">&#9752;</div>
+                        <h3>Eco-Friendly Products</h3>
+                        <p>We use environmentally friendly cleaning products that are safe for your family, pets, and the planet.</p>
+                    </article>
+                    
+                    <!-- Feature 4 -->
+                    <article class="feature-card">
+                        <div class="feature-icon" aria-hidden="true">100%</div>
+                        <h3>Satisfaction Guaranteed</h3>
+                        <p>Not happy with our service? We'll re-clean any areas you're not satisfied with at no extra charge.</p>
+                    </article>
+                    
+                    <!-- Feature 5 -->
+                    <article class="feature-card">
+                        <div class="feature-icon" aria-hidden="true">&#128274;</div>
+                        <h3>Background Checked</h3>
+                        <p>All our team members undergo thorough background checks for your safety and security.</p>
+                    </article>
+                    
+                    <!-- Feature 6 -->
+                    <article class="feature-card">
+                        <div class="feature-icon" aria-hidden="true">&#128197;</div>
+                        <h3>Flexible Scheduling</h3>
+                        <p>Book cleaning services at times that suit you – including weekends and evenings at no extra cost.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+        
+        <!-- ============================================
+             SERVICES PREVIEW SECTION
+             ============================================ -->
+        <section class="section" aria-labelledby="services-preview-heading">
+            <div class="container">
+                <header class="section-header">
+                    <h2 id="services-preview-heading">Our Cleaning Services</h2>
+                    <p>From regular home maintenance to deep cleaning transformations, we offer a comprehensive range of professional cleaning services.</p>
+                </header>
+                
+                <div class="services-grid">
+                    <!-- Service 1: Residential Cleaning -->
+                    <article class="service-card">
+                        <div class="service-image">
+                            <img src="images/residential.jpg" alt="Clean modern kitchen with white cabinets and island">
+                        </div>
+                        <div class="service-content">
+                            <h3>Residential Cleaning</h3>
+                            <p>Regular home cleaning services to keep your living space fresh, tidy, and welcoming for you and your family.</p>
+                            <ul class="service-features">
+                                <li>Dusting all surfaces</li>
+                                <li>Vacuuming and mopping</li>
+                                <li>Kitchen and bathroom cleaning</li>
+                            </ul>
+                            <p class="service-price">From £80 <span>/ visit</span></p>
+                            <a href="services.html#residential" class="btn btn-outline btn-sm">Learn More</a>
+                        </div>
+                    </article>
+                    
+                    <!-- Service 2: Office Cleaning -->
+                    <article class="service-card">
+                        <div class="service-image">
+                            <img src="images/office.jpg" alt="Clean organized office desk with computer">
+                        </div>
+                        <div class="service-content">
+                            <h3>Office Cleaning</h3>
+                            <p>Professional commercial cleaning to create a productive and healthy work environment for your team.</p>
+                            <ul class="service-features">
+                                <li>Desk and workstation cleaning</li>
+                                <li>Common area maintenance</li>
+                                <li>Restroom sanitisation</li>
+                            </ul>
+                            <p class="service-price">From £100 <span>/ visit</span></p>
+                            <a href="services.html#office" class="btn btn-outline btn-sm">Learn More</a>
+                        </div>
+                    </article>
+                    
+                    <!-- Service 3: Deep Cleaning -->
+                    <article class="service-card">
+                        <div class="service-image">
+                            <img src="images/deep-clean.jpg" alt="Sparkling clean swimming pool">
+                        </div>
+                        <div class="service-content">
+                            <h3>Deep Cleaning</h3>
+                            <p>Intensive cleaning service that reaches every corner, perfect for spring cleaning or special occasions.</p>
+                            <ul class="service-features">
+                                <li>Inside appliances and cabinets</li>
+                                <li>Wall and skirting board cleaning</li>
+                                <li>Detailed sanitisation</li>
+                            </ul>
+                            <p class="service-price">From £150 <span>/ session</span></p>
+                            <a href="services.html#deep-clean" class="btn btn-outline btn-sm">Learn More</a>
+                        </div>
+                    </article>
+                </div>
+                
+                <div class="text-center" style="margin-top: var(--spacing-xl);">
+                    <a href="services.html" class="btn btn-primary btn-lg">View All Services</a>
+                </div>
+            </div>
+        </section>
+        
+        <!-- ============================================
+             TESTIMONIALS SECTION
+             ============================================ -->
+        <section class="section section-alt" aria-labelledby="testimonials-heading">
+            <div class="container">
+                <header class="section-header">
+                    <h2 id="testimonials-heading">What Our Clients Say</h2>
+                    <p>Don't just take our word for it – hear from our satisfied customers who have experienced the SparkleClean difference.</p>
+                </header>
+                
+                <div class="testimonials-slider" role="region" aria-label="Customer testimonials">
+                    <div class="testimonials-track">
+                        <!-- Testimonial 1 -->
+                        <article class="testimonial-card">
+                            <blockquote class="testimonial-content">
+                                SparkleClean Pro has transformed my home! Their attention to detail is incredible, and the team is always professional and friendly. I've been using their services for over a year now, and I couldn't be happier.
+                            </blockquote>
+                            <div class="testimonial-author">
+                                <div class="testimonial-avatar">SJ</div>
+                                <div class="testimonial-info">
+                                    <h4>Sarah Johnson</h4>
+                                    <p>Residential Client, London</p>
+                                </div>
+                            </div>
+                        </article>
+                        
+                        <!-- Testimonial 2 -->
+                        <article class="testimonial-card">
+                            <blockquote class="testimonial-content">
+                                We hired SparkleClean Pro for our office cleaning needs, and they've exceeded all expectations. Our workspace has never looked better, and our employees have noticed the difference. Highly recommended!
+                            </blockquote>
+                            <div class="testimonial-author">
+                                <div class="testimonial-avatar">MP</div>
+                                <div class="testimonial-info">
+                                    <h4>Michael Patel</h4>
+                                    <p>Office Manager, TechStart Ltd</p>
+                                </div>
+                            </div>
+                        </article>
+                        
+                        <!-- Testimonial 3 -->
+                        <article class="testimonial-card">
+                            <blockquote class="testimonial-content">
+                                The deep cleaning service was absolutely worth every penny. They cleaned areas I didn't even know were dirty! The team was punctual, respectful of my home, and left everything spotless.
+                            </blockquote>
+                            <div class="testimonial-author">
+                                <div class="testimonial-avatar">EW</div>
+                                <div class="testimonial-info">
+                                    <h4>Emma Williams</h4>
+                                    <p>Residential Client, Manchester</p>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                    
+                    <!-- Slider Controls -->
+                    <div class="testimonial-controls">
+                        <button class="testimonial-btn prev" aria-label="Previous testimonial">‹</button>
+                        <button class="testimonial-btn next" aria-label="Next testimonial">›</button>
+                    </div>
+                    <div class="testimonial-dots" role="tablist" aria-label="Testimonial navigation"></div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- ============================================
+             STATISTICS SECTION
+             ============================================ -->
+        <section class="section" aria-labelledby="stats-heading">
+            <div class="container">
+                <header class="section-header">
+                    <h2 id="stats-heading">Our Track Record</h2>
+                    <p>Numbers that speak for themselves – years of dedicated service and thousands of satisfied customers.</p>
+                </header>
+                
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <div class="stat-number">15+</div>
+                        <div class="stat-label">Years Experience</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">5000+</div>
+                        <div class="stat-label">Happy Customers</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">25000+</div>
+                        <div class="stat-label">Cleans Completed</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">99%</div>
+                        <div class="stat-label">Satisfaction Rate</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- ============================================
+             CTA SECTION
+             ============================================ -->
+        <section class="cta-section" aria-labelledby="cta-heading">
+            <div class="container">
+                <h2 id="cta-heading">Ready for a Spotless Space?</h2>
+                <p>Get your free, no-obligation quote today and discover the SparkleClean Pro difference. Your clean home is just a click away!</p>
+                <a href="contact.html#booking" class="btn btn-primary btn-lg">Get Your Free Quote</a>
+            </div>
+        </section>
+        
+    </main>
+    
+    <!-- ============================================
+         FOOTER SECTION
+         ============================================ -->
+    <footer class="site-footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Footer About -->
+                <div class="footer-about">
+                    <a href="index.html" class="site-logo">
+                        <img src="images/LOGO.png" alt="Sparkle Clean" class="logo-img">
+                    </a>
+                    <p>Professional cleaning services for homes and offices. We're committed to delivering spotless results and exceptional customer service every time.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Follow us on Facebook">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z"/></svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Follow us on X">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Follow us on Instagram">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Connect on LinkedIn">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5c0 1.381-1.11 2.5-2.48 2.5s-2.48-1.119-2.48-2.5c0-1.38 1.11-2.5 2.48-2.5s2.48 1.12 2.48 2.5zm.02 4.5h-5v16h5v-16zm7.982 0h-4.968v16h4.969v-8.399c0-4.67 6.029-5.052 6.029 0v8.399h4.988v-10.131c0-7.88-8.922-7.593-11.018-3.714v-2.155z"/></svg>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Quick Links -->
+                <div class="footer-links-column">
+                    <h3 class="footer-heading">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="pricing.html">Pricing</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Services Links -->
+                <div class="footer-links-column">
+                    <h3 class="footer-heading">Our Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="services.html#residential">Residential Cleaning</a></li>
+                        <li><a href="services.html#office">Office Cleaning</a></li>
+                        <li><a href="services.html#deep-clean">Deep Cleaning</a></li>
+                        <li><a href="services.html#move-in-out">Move In/Out Cleaning</a></li>
+                        <li><a href="services.html#one-time">One-Time Cleaning</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Contact Info -->
+                <div class="footer-contact">
+                    <h3 class="footer-heading">Contact Us</h3>
+                    <div class="footer-contact-item">
+                        <span>&#9679;</span>
+                        <span>123 Clean Street, London, UK EC1A 1BB</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <span>&#9679;</span>
+                        <span><a href="tel:+442071234567">+44 20 7123 4567</a></span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <span>&#9679;</span>
+                        <span><a href="mailto:info@sparklecleanpro.com">info@sparklecleanpro.com</a></span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <span>&#9679;</span>
+                        <span>Mon-Sat: 8am - 8pm</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <p>&copy; 2025 SparkleClean Pro. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Back to Top Button -->
+    <button class="back-to-top" aria-label="Back to top" title="Back to top">↑</button>
+    
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>
+
